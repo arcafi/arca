@@ -1,21 +1,21 @@
 {
- "updated": 1797738697,
+ "updated": 1797842007,
  "chainId": 4663,
  "quote": "USDG",
  "venue": "Uniswap v4",
  "summary": {
   "total": 14,
   "tradeable": 9,
-  "thin": 4,
+  "thin": 3,
   "dead": 1,
-  "none": 0
+  "none": 1
  },
  "stocks": [
   {
    "sym": "SPY",
    "token": "0x117cc2133c37B721F49dE2A7a74833232B3B4C0C",
    "fee": 3000,
-   "spread": 0.65,
+   "spread": null,
    "impact10": 0.1,
    "twoWay": "deep",
    "status": "tradeable",
@@ -25,8 +25,8 @@
    "sym": "AAPL",
    "token": "0xaF3D76f1834A1d425780943C99Ea8A608f8a93f9",
    "fee": 3000,
-   "spread": 0.83,
-   "impact10": 0.2,
+   "spread": 0.38,
+   "impact10": 0.4,
    "twoWay": "deep",
    "status": "tradeable",
    "name": "Apple"
@@ -35,27 +35,17 @@
    "sym": "META",
    "token": "0xc0D6457C16Cc70d6790Dd43521C899C87ce02f35",
    "fee": 3000,
-   "spread": 0.48,
-   "impact10": 0.3,
+   "spread": 0.2,
+   "impact10": 0.4,
    "twoWay": "deep",
    "status": "tradeable",
    "name": "Meta"
   },
   {
-   "sym": "TSLA",
-   "token": "0x322F0929c4625eD5bAd873c95208D54E1c003b2d",
-   "fee": 3000,
-   "spread": 0.46,
-   "impact10": 0.4,
-   "twoWay": "deep",
-   "status": "tradeable",
-   "name": "Tesla"
-  },
-  {
    "sym": "MU",
    "token": "0xfF080c8ce2E5feadaCa0Da81314Ae59D232d4afD",
    "fee": 500,
-   "spread": -0.37,
+   "spread": -0.04,
    "impact10": 0.4,
    "twoWay": "deep",
    "status": "tradeable",
@@ -65,18 +55,28 @@
    "sym": "PLTR",
    "token": "0x894E1EC2D74FFE5AEF8Dc8A9e84686acCB964F2A",
    "fee": 10000,
-   "spread": 0.64,
-   "impact10": 0.6,
+   "spread": 0.44,
+   "impact10": 0.7,
    "twoWay": "deep",
    "status": "tradeable",
    "name": "Palantir"
   },
   {
+   "sym": "TSLA",
+   "token": "0x322F0929c4625eD5bAd873c95208D54E1c003b2d",
+   "fee": 3000,
+   "spread": 0.25,
+   "impact10": 0.8,
+   "twoWay": "deep",
+   "status": "tradeable",
+   "name": "Tesla"
+  },
+  {
    "sym": "AMD",
    "token": "0x86923f96303D656E4aa86D9d42D1e57ad2023fdC",
    "fee": 10000,
-   "spread": 1.05,
-   "impact10": 1.0,
+   "spread": 0.53,
+   "impact10": 1.2,
    "twoWay": "deep",
    "status": "tradeable",
    "name": "AMD"
@@ -85,8 +85,8 @@
    "sym": "GOOGL",
    "token": "0x2e0847E8910a9732eB3fb1bb4b70a580ADAD4FE3",
    "fee": 3000,
-   "spread": 0.98,
-   "impact10": 2.6,
+   "spread": 0.13,
+   "impact10": 2.5,
    "twoWay": "good",
    "status": "tradeable",
    "name": "Alphabet"
@@ -95,27 +95,17 @@
    "sym": "NVDA",
    "token": "0xd0601CE157Db5bdC3162BbaC2a2C8aF5320D9EEC",
    "fee": 3000,
-   "spread": null,
-   "impact10": 3.8,
+   "spread": 0.82,
+   "impact10": 3.9,
    "twoWay": "good",
    "status": "tradeable",
    "name": "NVIDIA"
   },
   {
-   "sym": "MSFT",
-   "token": "0xe93237C50D904957Cf27E7B1133b510C669c2e74",
-   "fee": 3000,
-   "spread": 1.2,
-   "impact10": 5.0,
-   "twoWay": "one-side",
-   "status": "thin",
-   "name": "Microsoft"
-  },
-  {
    "sym": "SPCX",
    "token": "0x4a0E65A3EcceC6dBe60AE065F2e7bb85Fae35eEa",
    "fee": 3000,
-   "spread": 1.94,
+   "spread": 0.87,
    "impact10": 5.3,
    "twoWay": "sell-only",
    "status": "thin",
@@ -125,8 +115,8 @@
    "sym": "COIN",
    "token": "0x6330D8C3178a418788dF01a47479c0ce7CCF450b",
    "fee": 10000,
-   "spread": 3.04,
-   "impact10": 6.1,
+   "spread": 1.68,
+   "impact10": 6.2,
    "twoWay": "one-side",
    "status": "thin",
    "name": "Coinbase"
@@ -135,8 +125,8 @@
    "sym": "AMZN",
    "token": "0x12f190a9F9d7D37a250758b26824B97CE941bF54",
    "fee": 3000,
-   "spread": 1.85,
-   "impact10": 215.0,
+   "spread": 1.53,
+   "impact10": 231.5,
    "twoWay": "one-side",
    "status": "thin",
    "name": "Amazon"
@@ -145,11 +135,21 @@
    "sym": "QQQ",
    "token": "0xD5f3879160bc7c32ebb4dC785F8a4F505888de68",
    "fee": 3000,
-   "spread": 4.99,
+   "spread": 4.86,
    "impact10": null,
    "twoWay": "none",
    "status": "dead",
    "name": "Nasdaq 100 ETF"
+  },
+  {
+   "sym": "MSFT",
+   "token": "0xe93237C50D904957Cf27E7B1133b510C669c2e74",
+   "fee": null,
+   "spread": null,
+   "impact10": null,
+   "twoWay": "none",
+   "status": "none",
+   "name": "Microsoft"
   }
  ]
 }
